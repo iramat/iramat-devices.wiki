@@ -1,1 +1,1 @@
-Iramat devices
+IRAMAT-LAPA devices
