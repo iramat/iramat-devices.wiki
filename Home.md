@@ -3,5 +3,5 @@
 
 | Nom | lien |
 | :--- | :---: |
-| Microscopie Optique | [[Link Text|Microscopie Optique]] |
+| Microscopie Optique | [[Microscopie Optique]] |
 
