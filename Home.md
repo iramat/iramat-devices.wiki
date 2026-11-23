@@ -1,7 +1,7 @@
 ## Instruments
 
 
-| Nom | lien |
+| Nom | description |
 | :--- | :---: |
-| Microscopie Optique | [[Microscopie Optique]] |
+| [[Microscopie Optique]] | AXIO Zeiss |
 
