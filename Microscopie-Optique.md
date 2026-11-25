@@ -48,11 +48,28 @@ Dans le porte filtre du condenseur (sous la platine) ou dans le trajet lumineux.
 
 ## Caméra
 
-Axiocam
+Axiocam 305 color
+
+| Caractéristique | Valeur |
+| --- | --- |
+| Type de capteur | CMOS |
+| Taille physique de capteur | 8.5 x 7.1mm |
+| Format du capteur | diagonale 11.1mm, soit 2/3" |
+| Taille de capteur | 5 Megapixels, 2464 hauteur x 2056 largeur |
+| Cadence d'images maximum | 36 fps |
+| Taille du pixel | 3.45 µm x 3.45 µm |
+| Interface optique | C-Mount (17.5mm) |
+| Adaptateurs possibles | 0.5x, 0.63x, 1.0x |
+| Gamme spectrale | Approx. 400 nm à 700 nm |
+| Modes couleur | RVB et NB |
+| Digitalisation | 8 et 12 bit/pixel |
+| Capacité maximale du puits | 10500 $e^-$ |
+| Bruit de lecture | 2.2 $e^-$ |
+
 
 ## Software
 
-Zeiss Zen Core
+Zeiss Zen Core v 3.3
 
 ### Connectivité
 
