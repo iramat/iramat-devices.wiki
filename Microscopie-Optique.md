@@ -75,7 +75,7 @@ Nom d'utilisateur et mot de passe sont indiqués sur la tour du PC
 -   **Dans la mesure du possible, éviter de toucher aux histogrammes de couleur (laisser les histogrammes d'origine)**
 -   Si la luminosité change entre ce que l'on repère et la photo prise (c'est un problème récurrent, revenir dans le chemin de lumière dans
     l'onglet qui se présente ainsi à gauche de l'image : 
-<img width="200" alt="image" src="https://github.com/user-attachments/assets/4fc90ec3-582d-4c9e-8e2c-7d25aa407c60" /><br>
+<br><img width="150" alt="image" src="https://github.com/user-attachments/assets/4fc90ec3-582d-4c9e-8e2c-7d25aa407c60" /><br>
 « light pass editing » puis revenir sur « settings1 » et en cliquant sur la lampe, décocher « settings » et ainsi on reprend la main
 -   Option pour réajuster la planéité : icône avec 3 petites piles
     surmontées d'un A (à gauche de l'écran)
