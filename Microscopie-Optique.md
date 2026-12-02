@@ -1,3 +1,11 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/iramat/iramat-devices/main/img/mopt.jpeg"
+       alt="Microscopie optique"
+       width="400">
+  <br>
+  <em>Microscopie optique — IRAMAT</em>
+</p>
+
 # Plateforme
 
 platine motorisée
