@@ -53,7 +53,7 @@ Nom d'utilisateur et mot de passe sont indiqués sur la tour du PC
 
 -   A l'aide de la manivelle, mettre la tourelle en position suffisamment haute
 -   Placer l'échantillon sous l'objectif du microscope
--   Se mettre à cheval entre le métal et la CPC et faire le réglage grossier avec la manivelle de la tourelle **toujours au X5 afin de ne pas cogner** jusqu'à obtenir une image nette de l'échantillon
+-   Se mettre à cheval entre le métal et la CPC et faire le réglage grossier avec la manivelle de la tourelle **toujours au X5 afin de ne pas cogner** jusqu'à obtenir une image nette de l'échantillon **[§ grossissements](#grossissements)**
 -   Le réglage plus fin ne se fait pas avec la manivelle de la tourelle mais avec les 2 molettes noires en dessous : en cours de manip, on n'utilise que ces 2 molettes
 -   Différents modes des images : sur la molette des objectifs, on trouve les numéros 1, 2 et 3 **[§ filtres](#filtres)**
 - Le polariseur permet de voir le relief et c'est bienvenu après une attaque métallo
