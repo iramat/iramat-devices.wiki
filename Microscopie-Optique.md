@@ -66,16 +66,16 @@ Nom d'utilisateur et mot de passe sont indiqués sur la tour du PC
 ### Clichés de détails
 
 -   « 2D-acquisition » (permet de prendre des détails)
--   « intensity » (c'est la luminosité) ou bien on utilise les 2 boutons à côté des molettes noires
+-   « intensity » (c'est la luminosité) ou bien on utilise les 2 boutons à côté des molettes noires **[§ plateforme](#plateforme)**
 -   « snap » pour prendre les clichés de détails : l'échelle se met automatiquement sur la photo
 -   Dans un premier temps, la photo n'est pas automatiquement sauvegardée : on clique droit sur la petite photo correspondante à droite de l'écran + « save as » en respectant l'arborescence imposée (voir fiche des consignes pour sauvegarder qui se trouve à côté du microscope)
--   Format d'enregistrement : Alex conseille JPEG. Pour un traitement d'images, Alex conseille TIF
+-   Format d'enregistrement : Alex conseille `JPEG`. Pour un traitement d'images, Alex conseille `TIF`
 -   Mesures à partir des images : cliquer sur icône ligne -> 1^er^ clic : point d'origine de la mesure, 2eme clic : point d'arrivée de
     la mesure et pour éloigner la notation de la mesure, cliquer une 3eme fois
 -   **Dans la mesure du possible, éviter de toucher aux histogrammes de couleur (laisser les histogrammes d'origine)**
 -   Si la luminosité change entre ce que l'on repère et la photo prise (c'est un problème récurrent, revenir dans le chemin de lumière dans
     l'onglet qui se présente ainsi à gauche de l'image : 
-<img width="303" height="208" alt="image" src="https://github.com/user-attachments/assets/4fc90ec3-582d-4c9e-8e2c-7d25aa407c60" />
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/4fc90ec3-582d-4c9e-8e2c-7d25aa407c60" /><br>
 « light pass editing » puis revenir sur « settings1 » et en cliquant sur la lampe, décocher « settings » et ainsi on reprend la main
 -   Option pour réajuster la planéité : icône avec 3 petites piles
     surmontées d'un A (à gauche de l'écran)
@@ -107,6 +107,8 @@ Nom d'utilisateur et mot de passe sont indiqués sur la tour du PC
 -   Remettre la housse du microscope
 
 # Plateforme
+
+manivelle de la tourelle (proche de l'ordinateur) et molettes (sous la plateforme)
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/iramat/iramat-devices/main/img/mopt_pltf_ordi_1.jpeg"
@@ -163,7 +165,7 @@ Dans le porte filtre du condenseur (sous la platine) ou dans le trajet lumineux.
 
 | numéro | nom court | nom long | description |
 | --- | --- | --- | --- |
-| 1 | BF | _BrightField_, Champ clair | |
+| 1 | BF | _BrightField_, Champ clair | Généralement choisi |
 | 2 | DF | _DarkField_, Champ sombre, Champ foncé | Intéressant pour observer certains minéraux |
 | 3 | Pol | _Polarizer_, polarisation | pour utiliser le polariseur, il faut en + utiliser la molette en dessous (sous les numéros 1,2,3) -> cette molette est sur HD par défaut et pour le polariseur, c'est C |
 | 4 | DIC |  | |
