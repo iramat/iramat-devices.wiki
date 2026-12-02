@@ -11,7 +11,7 @@
 Dégauchissage par aplanissement de l'échantillon. Pour avoir un échantillon bien plan, on met l'échantillon sur un morceau de pastilline, le tout sur une lame et on presse **(ne pas aller jusqu'au bout avec la presse)**
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/iramat/iramat-devices/main/img/preparation_schema_1.jpeg"
+  <img src="https://raw.githubusercontent.com/iramat/iramat-devices/main/img/mopt_preparation_schema_1.jpeg"
        alt="Dégauchissage"
        width="400">
   <br>
@@ -26,7 +26,7 @@ Dégauchissage par aplanissement de l'échantillon. Pour avoir un échantillon b
 - plaque en Plexiglass: mobile elle sert de support à l'échantillon
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/iramat/iramat-devices/main/img/preparation_1.jpeg"
+  <img src="https://raw.githubusercontent.com/iramat/iramat-devices/main/img/mopt_preparation_1.jpeg"
        alt="Dégauchissage"
        width="400">
   <br>
