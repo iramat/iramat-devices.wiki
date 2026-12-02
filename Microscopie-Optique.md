@@ -55,18 +55,10 @@ Nom d'utilisateur et mot de passe sont indiqués sur la tour du PC
 -   Placer l'échantillon sous l'objectif du microscope
 -   Se mettre à cheval entre le métal et la CPC et faire le réglage grossier avec la manivelle de la tourelle **toujours au X5 afin de ne pas cogner** jusqu'à obtenir une image nette de l'échantillon
 -   Le réglage plus fin ne se fait pas avec la manivelle de la tourelle mais avec les 2 molettes noires en dessous : en cours de manip, on n'utilise que ces 2 molettes
--   Différents modes des images : sur la molette des objectifs, on trouve les numéros 1, 2 et 3 [§ filtres](#filtres)
-
-    -   Champ clair : « 1 »
-    -   Champ foncé : « 2 » (intéressant pour observer certains minéraux)
-    -   Polariseur : « 3 » : pour utiliser le polariseur, il faut en + utiliser la molette en dessous (sous les numéros 1,2,3) -> cette molette est sur HD par défaut et pour le polariseur, c'est C
-
+-   Différents modes des images : sur la molette des objectifs, on trouve les numéros 1, 2 et 3 **[§ filtres](#filtres)**
 - Le polariseur permet de voir le relief et c'est bienvenu après une attaque métallo
-
 - Molette noire de droite : change l'angle d'incidence de la lumière
-
 - Après avoir utilisé le polariseur : penser à quitter le « 3 » et à remettre en HD
-
 - A titre d'exemple : 15% d'intensité pour la puissance de la lampe et 14 ms de temps d'exposition pour un métal poli
 
 ## Acquisitions
@@ -74,28 +66,20 @@ Nom d'utilisateur et mot de passe sont indiqués sur la tour du PC
 ### Clichés de détails
 
 -   « 2D-acquisition » (permet de prendre des détails)
-
 -   « intensity » (c'est la luminosité) ou bien on utilise les 2 boutons à côté des molettes noires
-
 -   « snap » pour prendre les clichés de détails : l'échelle se met automatiquement sur la photo
-
 -   Dans un premier temps, la photo n'est pas automatiquement sauvegardée : on clique droit sur la petite photo correspondante à droite de l'écran + « save as » en respectant l'arborescence imposée (voir fiche des consignes pour sauvegarder qui se trouve à côté du microscope)
-
 -   Format d'enregistrement : Alex conseille JPEG. Pour un traitement d'images, Alex conseille TIF
-
 -   Mesures à partir des images : cliquer sur icône ligne -> 1^er^ clic : point d'origine de la mesure, 2eme clic : point d'arrivée de
     la mesure et pour éloigner la notation de la mesure, cliquer une 3eme fois
-
 -   **Dans la mesure du possible, éviter de toucher aux histogrammes de couleur (laisser les histogrammes d'origine)**
-
 -   Si la luminosité change entre ce que l'on repère et la photo prise (c'est un problème récurrent, revenir dans le chemin de lumière dans
-    l'onglet qui se présente ainsi à gauche de l'image : « light pass editing » puis revenir sur « settings1 » et en cliquant sur la lampe, décocher « settings » et ainsi on reprend la main
-
+    l'onglet qui se présente ainsi à gauche de l'image : 
+<img width="303" height="208" alt="image" src="https://github.com/user-attachments/assets/4fc90ec3-582d-4c9e-8e2c-7d25aa407c60" />
+« light pass editing » puis revenir sur « settings1 » et en cliquant sur la lampe, décocher « settings » et ainsi on reprend la main
 -   Option pour réajuster la planéité : icône avec 3 petites piles
     surmontées d'un A (à gauche de l'écran)
-
 -   Option du « Z stack » : prendre 2 coins opposés de l'image. Se mettre au 1^er^ point + « set » puis se mettre sur le 2^ème^ point (en diagonale) + « set » : le pas se met ainsi que le nombre de clichés.
-
 -   L'image se reconstitue et c'est mieux de prendre plusieurs images à fort grossissement qu'une seule image
 
 ### Mosaïques
@@ -118,11 +102,8 @@ Nom d'utilisateur et mot de passe sont indiqués sur la tour du PC
 #### Fin de manip
 
 -   Couper le programme en 1^er^
-
 -   Eteindre les 2 boitiers blancs
-
 -   Ordinateur reste allumé, juste couper les écrans
-
 -   Remettre la housse du microscope
 
 # Plateforme
@@ -177,7 +158,15 @@ réfléchie
 ## filtres
 > filtres lumineux, technique éclairage
 
+
 Dans le porte filtre du condenseur (sous la platine) ou dans le trajet lumineux.
+
+| numéro | nom court | nom long | description |
+| --- | --- | --- | --- |
+| 1 | BF | _BrightField_, Champ clair | |
+| 2 | DF | _DarkField_, Champ sombre, Champ foncé | Intéressant pour observer certains minéraux |
+| 3 | Pol | _Polarizer_, polarisation | pour utiliser le polariseur, il faut en + utiliser la molette en dessous (sous les numéros 1,2,3) -> cette molette est sur HD par défaut et pour le polariseur, c'est C |
+| 4 | DIC |  | |
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/iramat/iramat-devices/main/img/mopt_filtres_polarizer_1.jpeg"
@@ -186,13 +175,6 @@ Dans le porte filtre du condenseur (sous la platine) ou dans le trajet lumineux.
   <br>
   <em>Filtres (en bleu)</em>
 </p>
-
-| numéro | nom court | nom long | description |
-| --- | --- | --- | --- |
-| 1 | BF | _BrightField_, champ clair | |
-| 2 | DF | _DarkField_, Champ sombre | |
-| 3 | Pol | _Polarizer_, polarisation | |
-| 4 | DIC |  | |
 
 # Detector
 
