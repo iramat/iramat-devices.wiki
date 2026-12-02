@@ -215,7 +215,7 @@ Zeiss Zen Core
 
 # Autre documentation
 
--https://github.com/iramat/iramat-devices/docs/mopt
+- https://github.com/iramat/iramat-devices/tree/main/docs/mopt
 
 
 
