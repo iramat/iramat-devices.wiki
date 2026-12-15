@@ -215,6 +215,8 @@ Zeiss Zen Core
 
 # Résultats
 
+## Nommer les images
+
 Par convention<sup><a href="#fn-1" id="ref-1">1</a></sup>, et pour faciliter la mise en routine des traitements et de l'interopérabilité, les suffixes des mosaïques se font comme suit
 
 | suffixe | description |
