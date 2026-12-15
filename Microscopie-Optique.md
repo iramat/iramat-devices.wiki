@@ -213,10 +213,24 @@ Zeiss Zen Core v 3.3
 
 Zeiss Zen Core
 
+# Résultats
+
+Par convention<sup><a href="#fn-1" id="ref-1">1</a></sup>, et pour faciliter la mise en routine des traitements et de l'interopérabilité, les suffixes des mosaïques se font comme suit
+
+| suffixe | description |
+| --- | --- |
+| `_unet `| avant attaque |
+| `_nita `| après attaque Nital |
+| `_obff `| après attaque Öberhoffer |
+
+La liste complète des suffixes est disponible sur le site web <a href="https://iramat.github.io/iramat-apps/imagery/lod/#suffixes" target="_blank">iramat-apps</a>
+
 # Autre documentation
 
 - https://github.com/iramat/iramat-devices/tree/main/docs/mopt
 
+---
 
+<a id="fn-1">1.</a> résultat de la <a href="https://github.com/orgs/iramat/discussions/59" target="_blank">Discussion 59</a> [↩](#ref-1)
 
 
